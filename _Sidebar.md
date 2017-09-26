@@ -1,8 +1,0 @@
-Home
-
-Arts
-
-Culture
-
-Economy
-
